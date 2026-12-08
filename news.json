@@ -19,7 +19,8 @@
           "name": "松本博文さん（Yahoo!ニュース エキスパート）",
           "url": "https://news.yahoo.co.jp/expert/articles/db2f0a9a266aeccf9de8e41ef2dcdb42ffb2056b"
         }
-      ]
+      ],
+      "kind": "news"
     },
     {
       "id": "2026-12-13-nhk-fujii-yamazaki",
@@ -39,7 +40,8 @@
           "name": "松本博文さん（Yahoo!ニュース エキスパート）",
           "url": "https://news.yahoo.co.jp/expert/articles/376aee624ab7ff67c2e906f37d814062768196e7"
         }
-      ]
+      ],
+      "kind": "news"
     },
     {
       "id": "2026-12-08-fujii-ibusuki-school",
@@ -55,7 +57,9 @@
           "name": "KYT鹿児島読売テレビ（Infoseekニュース）",
           "url": "https://news.infoseek.co.jp/article/kyt_2026120803622232/"
         }
-      ]
+      ],
+      "kind": "topic",
+      "notify": false
     },
     {
       "id": "2026-12-06-tatsujin-hanyu-champion",
@@ -79,7 +83,8 @@
           "name": "羽生善治 達人戦（将棋散歩）",
           "url": "https://shogi-sanpo.com/fujiisouta/kisen/tatsujin/tournament_4/"
         }
-      ]
+      ],
+      "kind": "news"
     },
     {
       "id": "2026-11-27-osho76-nagase-challenger",
@@ -99,7 +104,8 @@
           "name": "日本将棋連盟",
           "url": "https://www.shogi.or.jp/news/view.php?id=20260820-002"
         }
-      ]
+      ],
+      "kind": "news"
     },
     {
       "id": "2026-11-21-ryuoh-g4-fujii-6th",
@@ -123,7 +129,8 @@
           "name": "藤井聡太 対局データ（将棋散歩）",
           "url": "https://shogi-sanpo.com/fujiisouta/kisen/ryuou/20261120/"
         }
-      ]
+      ],
+      "kind": "news"
     }
   ]
 }
