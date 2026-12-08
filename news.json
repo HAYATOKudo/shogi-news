@@ -1,6 +1,46 @@
 {
-  "updated": "2026-12-08T22:58:00+09:00",
+  "updated": "2026-12-08T23:05:00+09:00",
   "items": [
+    {
+      "id": "2026-12-17-ginga-fujii-sato",
+      "date": "2026-12-17",
+      "title": "【放送予定】12/17 銀河戦 藤井竜王が佐藤天彦九段と対戦",
+      "summary": "12月17日（木）午後8時から、囲碁・将棋チャンネル（スカパー！やケーブルテレビ）で、第34期銀河戦の決勝トーナメント2回戦「藤井聡太竜王・名人 対 佐藤天彦九段」が放送される予定です。先手と後手は振り駒で決まります。藤井竜王は11月26日放送の1回戦で吉池隆真四段に勝って勝ち上がっており、銀河戦3回目の優勝をめざしています。インターネットでも有料の配信があります。",
+      "sources": [
+        {
+          "name": "日本将棋連盟 銀河戦",
+          "url": "https://www.shogi.or.jp/match/ginga/"
+        },
+        {
+          "name": "藤井聡太 対局データ（将棋散歩）",
+          "url": "https://shogi-sanpo.com/fujiisouta/kisen/ginga/tournament_34/"
+        },
+        {
+          "name": "松本博文さん（Yahoo!ニュース エキスパート）",
+          "url": "https://news.yahoo.co.jp/expert/articles/db2f0a9a266aeccf9de8e41ef2dcdb42ffb2056b"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13-nhk-fujii-yamazaki",
+      "date": "2026-12-13",
+      "title": "【放送予定】12/13 NHK杯 藤井竜王が山崎隆之九段と3回戦",
+      "summary": "12月13日（日）午前10時30分から、NHK Eテレで第76回NHK杯テレビ将棋トーナメントの3回戦第3局「山崎隆之九段 対 藤井聡太竜王」が放送される予定です。藤井竜王はNHK杯の選手権者（前回の優勝者）で、報道では3連覇をめざしているとされています。NHK杯は事前に収録された対局を放送する番組です。",
+      "sources": [
+        {
+          "name": "NHK NHK杯テレビ将棋トーナメント",
+          "url": "https://www.web.nhk/tv/an/goshogi/pl/series-tep-P84WQ1GW9V"
+        },
+        {
+          "name": "藤井聡太 今後の対局予定（将棋散歩）",
+          "url": "https://shogi-sanpo.com/fujiisouta/next/"
+        },
+        {
+          "name": "松本博文さん（Yahoo!ニュース エキスパート）",
+          "url": "https://news.yahoo.co.jp/expert/articles/376aee624ab7ff67c2e906f37d814062768196e7"
+        }
+      ]
+    },
     {
       "id": "2026-12-08-fujii-ibusuki-school",
       "date": "2026-12-08",
@@ -14,6 +54,30 @@
         {
           "name": "KYT鹿児島読売テレビ（Infoseekニュース）",
           "url": "https://news.infoseek.co.jp/article/kyt_2026120803622232/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06-tatsujin-hanyu-champion",
+      "date": "2026-12-06",
+      "title": "達人戦で羽生善治九段が優勝、森内俊之九段は準決勝で敗退",
+      "summary": "ABEMAで配信された第4回達人戦立川立飛杯（東京・立川）は、12月6日の決勝で羽生善治九段が郷田真隆九段に91手で勝ち、3年ぶり2度目の優勝を果たしました。第1回大会に続く優勝で、これまでの優勝者は第1回が羽生九段、第2回が丸山忠久九段、第3回が森内俊之九段です。羽生九段は準決勝で三浦弘行九段に勝って決勝へ進みました。前回の優勝者の森内俊之九段は、5日の準々決勝で藤井猛九段に勝ったものの、6日の準決勝で郷田九段に敗れました。",
+      "sources": [
+        {
+          "name": "日本将棋連盟（公式X）",
+          "url": "https://x.com/shogi_jsa/status/2129865874802659435"
+        },
+        {
+          "name": "ABEMA TIMES（Yahoo!ニュース）",
+          "url": "https://news.yahoo.co.jp/articles/11d9538defccc52e08d94f4988cdb92150048ac5"
+        },
+        {
+          "name": "立川経済新聞",
+          "url": "https://tachikawa.keizai.biz/headline/4236"
+        },
+        {
+          "name": "羽生善治 達人戦（将棋散歩）",
+          "url": "https://shogi-sanpo.com/fujiisouta/kisen/tatsujin/tournament_4/"
         }
       ]
     },
