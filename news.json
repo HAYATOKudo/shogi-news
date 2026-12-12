@@ -1,6 +1,27 @@
 {
-  "updated": "2026-12-08T23:05:00+09:00",
+  "updated": "2026-12-12T12:50:00+09:00",
   "items": [
+    {
+      "id": "2026-12-11-junni-a-r6",
+      "date": "2026-12-11",
+      "kind": "news",
+      "title": "A級順位戦6回戦、豊島九段が初黒星 永瀬九段と5勝1敗で首位に並ぶ",
+      "summary": "第85期順位戦A級6回戦で、近藤誠也八段が豊島将之九段に勝ち、豊島九段は開幕5連勝のあと初めて敗れました。前日には永瀬拓矢九段が佐藤天彦九段に勝っており、永瀬九段と豊島九段がともに5勝1敗で首位に並んでいます。4勝2敗の増田康宏八段が1勝差で追い、名人への挑戦権争いは続きます。",
+      "sources": [
+        {
+          "name": "マイナビニュース",
+          "url": "https://news.mynavi.jp/article/20261211-5529012"
+        },
+        {
+          "name": "MEDIA DOGS",
+          "url": "https://mediadogs.jp/2026/12/12/toyoshima-a-class-loss/"
+        },
+        {
+          "name": "毎日新聞",
+          "url": "https://news.yahoo.co.jp/articles/a0c94ac7dcdb3f3c8d98477247df5739e12bd073"
+        }
+      ]
+    },
     {
       "id": "2026-12-17-ginga-fujii-sato",
       "date": "2026-12-17",
